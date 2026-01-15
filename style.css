@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 20px 60px;
+    gap: 40px;
+    position: sticky;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#home {
+    background-color: #bbb;
+}
+#about {
+    background-color: #aaa;
+}
+#works {
+    background-color: #999;
+}
+
+
+nav {
+    background-color: #333;
+    width: 100vw;
+    padding: 0 40px;
+    position: fixed;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 0;
+}
+nav ul li {
+    position: relative;
+}
+nav ul li a {
+    display: block;
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+nav ul li a:hover {
+    color: #ffd700;
+    background-color: #555;
+    border-bottom: 3px solid #ffd700;
+}
